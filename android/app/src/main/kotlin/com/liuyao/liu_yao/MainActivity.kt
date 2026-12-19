@@ -35,21 +35,6 @@ class MainActivity : FlutterActivity() {
                         "pickDeskImage" -> pickDeskImage(result)
                         "loadDeskImage", "saveDeskImage", "resetDeskImage", "deleteDeskDraft",
                         "loadDeskStyle", "saveDeskStyle" -> deskImages.handle(call, result)
-                        "openModelRegistration" -> {
-                            val source = Uri.parse(call.arguments as String)
-                            if (source.scheme != "https" || source.authority != "maas.antdigital.com" ||
-                                source.query != null || source.fragment != null ||
-                                !(source.encodedPath ?: "").matches(Regex("/(invite/[A-Za-z0-9_-]+)?"))) {
-                                result.error("registration_url", "注册链接无效", null)
-                            } else {
-                                try {
-                                    startActivity(Intent(Intent.ACTION_VIEW, source))
-                                    result.success(null)
-                                } catch (_: ActivityNotFoundException) {
-                                    result.error("registration_browser", "未找到浏览器", null)
-                                }
-                            }
-                        }
                         "openClassicSource" -> {
                             val source = Uri.parse(call.arguments as String)
                             if (source.scheme != "https" || source.authority != "zh.wikisource.org") {

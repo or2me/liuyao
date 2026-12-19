@@ -482,23 +482,6 @@ class _ModelSettingsState extends State<_ModelEditor> {
     if (mounted && p != null) _choose(p);
   }
 
-  Future<void> _register() async {
-    FocusScope.of(context).unfocus();
-    const invite = String.fromEnvironment('ANT_INVITE');
-    final uri = Uri.https(
-      'maas.antdigital.com',
-      invite.isEmpty ? '/' : '/invite/$invite',
-    );
-    try {
-      await localStorage.invokeMethod<void>(
-        'openModelRegistration',
-        uri.toString(),
-      );
-    } on Exception {
-      if (mounted) setState(() => _error = '无法打开注册链接，请检查系统浏览器');
-    }
-  }
-
   Future<void> _pickProtocol() async {
     final p = await _pick(
       'API 协议',
@@ -968,31 +951,6 @@ class _ModelSettingsState extends State<_ModelEditor> {
                               ),
                             ),
                           _tabs(),
-                          if (provider != null)
-                            Padding(
-                              padding: const EdgeInsets.fromLTRB(6, 8, 6, 0),
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  TextButton.icon(
-                                    key: const ValueKey('model-registration'),
-                                    style: TextButton.styleFrom(
-                                      padding: EdgeInsets.zero,
-                                    ),
-                                    onPressed: _locked ? null : _register,
-                                    icon: const Icon(
-                                      Icons.open_in_new,
-                                      size: 17,
-                                    ),
-                                    label: const Text('注册阿里免费模型'),
-                                  ),
-                                  const Text(
-                                    '注册后请选择「蚂蚁数科 MaaS」。免费额度和计费以平台为准。',
-                                    style: _note,
-                                  ),
-                                ],
-                              ),
-                            ),
                           const SizedBox(height: 14),
                           _section([
                             if (provider != null) ...[

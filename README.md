@@ -6,7 +6,7 @@
 
 <img src="docs/01-question.png" width="30%" alt="定问"> <img src="docs/03-progress.png" width="30%" alt="摇卦"> <img src="docs/04-offline.png" width="30%" alt="离线排盘">
 
-从 Releases 下载以 `.apk` 结尾的通用安装包。可用同页的 `.sha256` 文件核对下载内容。公开版的注册链接直接打开蚂蚁数科 MaaS 首页。
+从 Releases 下载以 `.apk` 结尾的通用安装包。可用同页的 `.sha256` 文件核对下载内容。
 
 ## 从定问到解卦
 
@@ -34,7 +34,6 @@
 在问笺、卦桌或卦案右上角点「模型」。不开通在线服务也能摇卦、排盘和复盘。
 
 - **官方服务**。从「中国厂商」或「国际厂商」中选择，支持跨组搜索服务名和域名。预设提供地址和协议，模型可用性以账户权限与所在区域为准。请先核对目标域名，再填写该服务的 API 密钥。
-- **注册阿里免费模型**。链接在系统浏览器打开[蚂蚁数科 MaaS](https://maas.antdigital.com/)。注册后选择「蚂蚁数科 MaaS」，其密钥与「阿里云百炼」分开使用。免费额度和计费以平台为准。
 - **自定义 API**。可选填显示名称，选择 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 或 Gemini 协议。填写 HTTPS 基础地址（如 `https://api.example.com/v1`），也可粘贴完整请求地址。不要在地址中放入密钥。
 - **选择模型**。手动填写模型 ID，或点「获取可用模型」从服务返回的列表中选择。这一步仅向该服务发送鉴权请求，不发送卦案。接口不提供列表时请手动添加。支持 JSON Schema 的 Responses 模型可开启「严格 JSON 格式」。
 - **保存和切换**。点「保存」启用当前配置。点顶部「切换或添加配置」可另存多套服务。切换到其他配置后点「保存并启用」。已有密钥不会填入编辑框。修改目标地址后需重新填写密钥。
@@ -64,8 +63,6 @@ flutter analyze
 flutter test
 flutter build apk --release
 ```
-
-如需使用指定的邀请页，可在本机未入库的 `.env.invite` 中设置 `ANT_INVITE`，构建命令后加 `--dart-define-from-file=.env.invite`。邀请码会随 APK 分发，不要在该文件中放入密钥。未设置时打开平台首页。
 
 通用安装包生成在 `build/app/outputs/flutter-apk/app-release.apk`。在 Windows 上直接运行 `flutter test` 时，SoLoud 的宿主构建需要 Visual Studio 的 MSVC x64/x86 C++ 工具；Android APK 使用 Android NDK 编译音频库。
 

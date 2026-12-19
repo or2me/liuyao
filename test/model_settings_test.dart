@@ -37,7 +37,6 @@ void main() {
     String model = ReadingConfig.deepSeekModel,
     bool failSave = false,
     bool freshCast = false,
-    void Function(String)? onRegister,
   }) async {
     tester.view.devicePixelRatio = 1;
     tester.view.physicalSize = const Size(320, 640);
@@ -47,9 +46,6 @@ void main() {
     final messenger = tester.binding.defaultBinaryMessenger;
     messenger.setMockMethodCallHandler(localStorage, (call) async {
       switch (call.method) {
-        case 'openModelRegistration':
-          onRegister!(call.arguments as String);
-          return null;
         case 'loadConfig':
           return ReadingConfig(
             address,
@@ -222,18 +218,17 @@ void main() {
     );
   });
 
-  testWidgets('按名称或域名搜索全部厂商，注册只打开邀请页，不提交配置', (tester) async {
-    String? link;
-    final writes = await showSettings(tester, onRegister: (url) => link = url);
-    expect(link, isNull);
-    await tap(tester, find.text('注册阿里免费模型'));
-    const invite = String.fromEnvironment('ANT_INVITE');
-    expect(
-      link,
-      invite.isEmpty
-          ? 'https://maas.antdigital.com/'
-          : 'https://maas.antdigital.com/invite/$invite',
-    );
+  testWidgets('官方服务直接展示模型配置，不含推广入口', (tester) async {
+    await showSettings(tester);
+    expect(find.text('服务商'), findsOneWidget);
+    expect(find.text('DeepSeek'), findsOneWidget);
+    expect(find.byIcon(Icons.open_in_new), findsNothing);
+    expect(find.textContaining('注册'), findsNothing);
+    expect(find.textContaining('免费额度'), findsNothing);
+  });
+
+  testWidgets('按名称或域名搜索全部厂商并保存配置', (tester) async {
+    final writes = await showSettings(tester);
     expect(writes, isEmpty);
     await tap(tester, find.text('DeepSeek'));
     final search = find.byKey(const ValueKey('provider-search'));

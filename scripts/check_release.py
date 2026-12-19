@@ -10,7 +10,6 @@ from zipfile import ZipFile
 # New network destinations must be reviewed before shipping.
 APP_HOSTS = set("""
 api.deepseek.com api.openai.com api.anthropic.com generativelanguage.googleapis.com
-maas.antdigital.com
 maas-api.antdigital.com
 dashscope.aliyuncs.com
 api.moonshot.cn

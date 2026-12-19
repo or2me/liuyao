@@ -1,7 +1,7 @@
 name: liu_yao
 description: A tactile six-line coin casting app for Android.
 publish_to: none
-version: 1.10.0+15
+version: 1.10.1+16
 
 environment:
   sdk: ^3.13.4
