@@ -1,0 +1,41 @@
+name: liu_yao
+description: A tactile six-line coin casting app for Android.
+publish_to: none
+version: 1.10.0+15
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_soloud: ^5.5.1
+  liuyao_chart:
+    path: .agents/skills/liuyao-jiegua/engine
+  sensors_plus: ^7.1.1
+  vector_math: ^2.4.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .agents/skills/liuyao-jiegua/references/断占短约.md
+    - .agents/skills/liuyao-jiegua/references/周易经文.json
+    - assets/tabletop/desk_yangping.png
+    - assets/tabletop/sealed.png
+    - assets/tabletop/sealed.depth
+    - assets/tabletop/tipping.png
+    - assets/tabletop/tipping.depth
+    - assets/tabletop/qianlong_obverse.png
+    - assets/tabletop/qianlong_reverse.png
+    - assets/tabletop/wood.jpg
+    - assets/tabletop/shell.png
+    - assets/tabletop/coin_back.png
+    - assets/tabletop/coin_character.png
+    - assets/audio/cues/

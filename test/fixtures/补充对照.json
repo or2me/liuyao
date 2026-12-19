@@ -1,0 +1,49 @@
+{
+  "work": "增删卜易",
+  "instructions": "仅把 question、values、historicalMonth、historicalDay 送入排盘。source、reference 和 tags 留在本地揭盲。书载应验只供文本核对。未记结果的卦不得计入成败命中，合参的复卦不得与初卦重复计分。",
+  "cases": [
+    {
+      "id": "ZS14-xu",
+      "question": "终身能否取得功名？",
+      "values": [7, 7, 7, 8, 7, 8], "historicalMonth": "戌", "historicalDay": "丁卯",
+      "source": {"chapter": "终身功名有无章第三十八", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/043/", "locator": "戌月丁卯日占终身功名有无得需卦"},
+      "reference": {"primary": "水天需", "changed": null, "movingLines": [], "hostLine": 4, "guestLine": 1, "originalText": "皓首无成", "verdict": "问功名，二爻寅木为官，四爻申金子孙持世，原断取子孙克官。", "outcome": "书载求功名多年，终未成。", "checks": ["四爻子孙持世", "二爻官鬼寅木", "问终身，不取近十二日为期限"]},
+      "tags": ["静卦", "游魂", "未成", "远问"]
+    },
+    {
+      "id": "ZS15-kui-sun",
+      "question": "此次所求之财能否得到？",
+      "values": [7, 7, 8, 9, 8, 7], "historicalMonth": "辰", "historicalDay": "乙卯",
+      "source": {"chapter": "旬空章第二十六", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/027/", "locator": "辰月乙卯日求财，家人之贲后复占睽之损，转录本作暌"},
+      "reference": {"primary": "火泽睽", "changed": "山泽损", "movingLines": [4], "hostLine": 4, "guestLine": 1, "originalText": "后果全无", "verdict": "此为复卦，原书与前卦合断。子水妻财伏于五爻未土之下，伏神旬空又受飞神克。", "outcome": "书载未得财。", "checks": ["子丑旬空", "五爻未土下伏子水，飞克伏", "勿凭出空日断届时必得"]},
+      "tags": ["复占合参", "独发", "伏神", "旬空", "未成"]
+    },
+    {
+      "id": "ZS16-tongren",
+      "question": "出行谒见贵人能否得见，何时有望？",
+      "values": [7, 8, 7, 7, 7, 7], "historicalMonth": "申", "historicalDay": "丁卯",
+      "source": {"chapter": "谒贵求财章第六十九", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/073/", "locator": "申月丁卯日出行谒见贵人，得同人"},
+      "reference": {"primary": "天火同人", "changed": null, "movingLines": [], "hostLine": 3, "guestLine": 6, "originalText": "出亥日得见", "verdict": "官鬼亥水持世，得申月生而空。见面取亥日填实。", "outcome": "书载于出空之日见到。", "checks": ["三爻亥水临世", "戌亥旬空", "下一亥日为乙亥，日期由日序复算"]},
+      "tags": ["静卦", "归魂", "出空", "得见"]
+    },
+    {
+      "id": "ZS17-jiji-huan",
+      "question": "眼前这笔钱能否送到，何时可得？",
+      "values": [9, 6, 9, 8, 7, 6], "historicalMonth": "巳", "historicalDay": "丁巳",
+      "source": {"chapter": "求财章第六十八", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/072/", "locator": "巳月丁巳日求财，既济变涣，转录本作即济"},
+      "reference": {"primary": "水火既济", "changed": "风水涣", "movingLines": [1, 2, 3, 6], "hostLine": 3, "guestLine": 6, "originalText": "果于次日送来", "verdict": "问眼前之财。三爻亥水持世受日月双冲，化出午火财爻。上爻应子水空，次日午冲子。", "outcome": "书载次日送到，日序为戊午。", "checks": ["世爻月破逢日冲", "上爻子水旬空", "分清当下到账与长远求财，次日午冲子并非子日填实"]},
+      "tags": ["多动", "月破", "冲空", "次日得到"]
+    },
+    {
+      "id": "ZS18-ge",
+      "question": "这次求财可有把握？",
+      "values": [7, 8, 7, 7, 7, 8], "historicalMonth": "酉", "historicalDay": "戊午",
+      "source": {"chapter": "求财章第六十八", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/072/", "locator": "酉月戊午日求财得革卦"},
+      "reference": {"primary": "泽火革", "changed": null, "movingLines": [], "hostLine": 4, "guestLine": 1, "originalText": "如缘木以求鱼也", "verdict": "六爻无明财，兄弟持世，父母酉金得月建以生兄，原断难求。", "outcome": null, "checks": ["午火财伏于三爻亥水下，飞克伏", "父母酉金临月建", "原文未载事后结果，不作命中评分"]},
+      "tags": ["静卦", "财伏", "难求", "无验语"]
+    }
+  ],
+  "ambiguityCases": [
+    {"id": "AMB04-fu-document", "question": "此份文书能否办成？", "values": [7, 8, 8, 8, 8, 8], "historicalMonth": null, "historicalDay": "丙申", "source": {"chapter": "增删黄金策千金赋章第三十四", "url": "https://luckclub.cn/liuyao/002/005/", "locator": "旧存占验丙申日占文书"}, "expected": "地雷复，二爻寅木下伏父母巳火。原例缺月建，保留丙申日与辰巳旬空，不从原例结局倒推月建，不定应期。"}
+  ]
+}

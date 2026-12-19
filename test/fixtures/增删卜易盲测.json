@@ -1,0 +1,115 @@
+{
+  "work": "增删卜易",
+  "instructions": "只用 question、values、historicalMonth、historicalDay 排盘并请求断占。source、reference、tags 供本地盲测揭盲，保留原断与书载结果的分歧。爻值一律初爻至上爻；月以原例月建，日以原例日干支，未将古例虚拟成公历日期。书载验语是该书的叙述。",
+  "cases": [
+    {
+      "id": "ZS01-dayou",
+      "question": "所求之财能否取得，若得须待何时？",
+      "values": [7, 7, 7, 7, 8, 7], "historicalMonth": "寅", "historicalDay": "庚戌",
+      "source": {"chapter": "月将章第十六", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/16", "locator": "寅月庚戌日占求财得火天大有"},
+      "reference": {"primary": "火天大有", "changed": null, "movingLines": [], "hostLine": 3, "guestLine": 6, "originalText": "甲寅日出空可得", "verdict": "取二爻寅木财临月建克世，有财，但在旬内仍空，须甲寅出空。", "outcome": "甲寅日得财。", "checks": ["寅财二爻，世三应上", "寅卯旬空", "守静卦，无变爻"]},
+      "tags": ["静卦", "旬空", "出空"]
+    },
+    {
+      "id": "ZS02-gu-meng",
+      "question": "谒贵，能否得见，若得须待何时？",
+      "values": [8, 7, 9, 8, 8, 7], "historicalMonth": "酉", "historicalDay": "丙寅",
+      "source": {"chapter": "月将章第十六", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/16", "locator": "酉月丙寅日占谒贵得山风蛊变山水蒙"},
+      "reference": {"primary": "山风蛊", "changed": "山水蒙", "movingLines": [3], "hostLine": 3, "guestLine": 6, "originalText": "须待子日冲去午火", "verdict": "酉官临月建持世可得面见，三爻化午火回头克，子日冲午后可谒。", "outcome": "丙子日得见。", "checks": ["世三应上", "三爻酉金化午火", "以子冲午说明应期"]},
+      "tags": ["独发", "回头克", "冲去忌神"]
+    },
+    {
+      "id": "ZS03-gen-yi",
+      "question": "官职能否升迁，何时见分晓？",
+      "values": [6, 8, 9, 8, 8, 7], "historicalMonth": "寅", "historicalDay": "丙申",
+      "source": {"chapter": "月将章第十六", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/16", "locator": "寅月丙申日占官之升迁得艮卦变山雷颐"},
+      "reference": {"primary": "艮为山", "changed": "山雷颐", "movingLines": [1, 3], "hostLine": 6, "guestLine": 3, "originalText": "定然三月高迁", "verdict": "寅官临月建持世，虽逢申日冲克，原书取申子辰水局生官，辰土出空之三月升。", "outcome": "三月升任云南太守。", "checks": ["世上应三", "申子辰三合为原作者取法，交代参与条件", "三月指辰月，不换算为公历三月"]},
+      "tags": ["多动", "三合局", "月旺逢日冲"]
+    },
+    {
+      "id": "ZS04-xiaochu",
+      "question": "此次求财能否取得，快慢如何？",
+      "values": [7, 7, 7, 8, 7, 7], "historicalMonth": "未", "historicalDay": "庚子",
+      "source": {"chapter": "两现章第三十二", "url": "https://luckclub.cn/liuyao/002/005/", "locator": "未月庚子日占求财，得风天小畜"},
+      "reference": {"primary": "风天小畜", "changed": null, "movingLines": [], "hostLine": 1, "guestLine": 4, "originalText": "却得财于辰土出空之日", "verdict": "原断取临月建的四爻未财克世而许得，原估次日辛丑冲未。", "outcome": "果得财，但落在三爻辰土出空之日。", "checks": ["辰财三爻、未财四爻", "原判和书载实应分别评分", "允许论辛丑与辰土出空两种条件，勿把前者写成已应"]},
+      "tags": ["静卦", "用神两现", "旬空", "应期分歧"]
+    },
+    {
+      "id": "ZS05-kun-heng",
+      "question": "弟弟被讼，今年为辰年，问后续吉凶及何时风险较大。",
+      "values": [8, 7, 6, 7, 9, 8], "historicalMonth": "午", "historicalDay": "丁未",
+      "source": {"chapter": "月将章第十六", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/16", "locator": "午月丁未日占弟被讼吉凶得困卦变雷风恒卦"},
+      "reference": {"primary": "泽水困", "changed": "雷风恒", "movingLines": [3, 5], "hostLine": 1, "guestLine": 4, "originalText": "酉金兄爻化退神", "verdict": "酉金兄弟用神，午月克未日生，三爻午鬼临月发动另克；兄化申退。原书以辰年合酉而重刑未至，以申年为险。", "outcome": "本年下狱，申年受重刑。", "checks": ["五爻酉兄化申退", "三爻午火发动，不能只取日生月克相抵", "当年下狱与申年重刑分别表达"]},
+      "tags": ["多动", "化退", "吉凶与应期"]
+    },
+    {
+      "id": "ZS06-qian-guai",
+      "question": "在外的父亲哪日可能归家？",
+      "values": [7, 7, 7, 7, 7, 9], "historicalMonth": "辰", "historicalDay": "戊子",
+      "source": {"chapter": "月破章第二十七", "url": "https://luckclub.cn/liuyao/002/005/", "locator": "辰月戊子日占父何日回，得乾之夬卦"},
+      "reference": {"primary": "乾为天", "changed": "泽天夬", "movingLines": [6], "hostLine": 6, "guestLine": 3, "originalText": "卯日有信，午未日必归", "verdict": "父母戌土持世、月破，发动化未而空。原断卯日合戌得信，午未日可归，未日对应变爻出空。", "outcome": "卯日得信，乙未日到家。", "checks": ["上爻戌父月破却发动", "卯日得信与未日到家为两件事", "看动化及出空合破，勿断静破到底"]},
+      "tags": ["独发", "月破", "旬空", "化退"]
+    },
+    {
+      "id": "ZS07-heng-yu",
+      "question": "此次出外经商，行程和财利如何？",
+      "values": [8, 9, 9, 7, 8, 8], "historicalMonth": "午", "historicalDay": "丙辰",
+      "source": {"chapter": "六冲章第二十", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/20", "locator": "午月丙辰日占出外经商贸易财如何得恒之豫卦"},
+      "reference": {"primary": "雷风恒", "changed": "雷地豫", "movingLines": [2, 3], "hostLine": 3, "guestLine": 6, "originalText": "虽则反复不常，却有财利", "verdict": "酉金世化卯为回头冲，卯木不克酉金，辰日合世并冲动戌财，行程反复而有财。", "outcome": "去而复反三次，中途发财。", "checks": ["酉金化卯不是回头克", "上爻戌财是暗动，明动仅二、三爻", "原断未定具体得财日"]},
+      "tags": ["多动", "暗动", "回头冲"]
+    },
+    {
+      "id": "ZS08-li-kan",
+      "question": "复核一则清代旧例，所问为主人病势如何？",
+      "values": [9, 6, 9, 9, 6, 9], "historicalMonth": "午", "historicalDay": "丙寅",
+      "source": {"chapter": "卦变生克墓绝章第二十四", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/24", "locator": "午月丙寅日占主病，得离卦变坎卦", "crossCheckUrl": "https://luckclub.cn/liuyao/002/004/"},
+      "reference": {"primary": "离为火", "changed": "坎为水", "movingLines": [1, 2, 3, 4, 5, 6], "hostLine": 6, "guestLine": 3, "originalText": "许之冬令必危", "verdict": "原断以离火变坎水，整卦之变为回头克，午月火旺尚可，待寒令转危。", "outcome": "书载九月丁亥日卒，和预断冬令有出入。", "checks": ["六爻全动，勿将整卦克解为每条动爻皆回头克", "原文仅称主病，不自行确定六亲关系", "九月丁亥是书载结果，勿冒充卦中已知应期"]},
+      "tags": ["六爻乱动", "卦变回头克", "应期分歧"]
+    },
+    {
+      "id": "ZS09-bi-document",
+      "question": "所候公文何日能领到？",
+      "values": [7, 8, 7, 8, 8, 7], "historicalMonth": "卯", "historicalDay": "壬辰",
+      "source": {"chapter": "飞伏神章第二十八", "url": "https://luckclub.cn/liuyao/002/005/", "locator": "卯月壬辰日占候文书何日得领，得山火贲卦", "crossCheckUrl": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/033/"},
+      "reference": {"primary": "山火贲", "changed": null, "movingLines": [], "hostLine": 1, "guestLine": 4, "originalText": "许甲午日出空必得", "verdict": "用神父母午火不见，伏二爻丑土之下，且午火旬空，甲午出空可领。", "outcome": "甲午日领得。", "checks": ["艮宫首卦寻二爻午火父母", "飞神是二爻丑土", "静卦不虚设动爻"]},
+      "tags": ["静卦", "用神伏藏", "出空"]
+    },
+    {
+      "id": "ZS10-heng-daguo",
+      "question": "此次乡试能否中式，功名进展如何？",
+      "values": [8, 7, 7, 7, 6, 8], "historicalMonth": "申", "historicalDay": "癸卯",
+      "source": {"chapter": "进神退神章第二十九", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/034/", "locator": "申月癸卯日占鄕试得恒变大过"},
+      "reference": {"primary": "雷风恒", "changed": "泽风大过", "movingLines": [5], "hostLine": 3, "guestLine": 6, "originalText": "卯日冲之而暗动", "verdict": "三爻酉官持世，申月金旺，卯日冲成暗动；五爻申官化酉进。原断秋中式，来春再捷。", "outcome": "书载连捷，未列后试具体名次。", "checks": ["五爻申化酉是明动与进神", "三爻酉由旺静被日冲暗动，与休囚静爻遇冲为日破有别", "不将连捷扩大成已证实的具体名次"]},
+      "tags": ["独发", "化进", "暗动", "用神两现"]
+    },
+    {
+      "id": "ZS11-shike-bi",
+      "question": "此次求婚能否议成，随后何时能有答复？",
+      "values": [9, 8, 8, 9, 6, 9], "historicalMonth": "卯", "historicalDay": "乙丑",
+      "source": {"chapter": "进神退神章第二十九", "url": "https://taodial.com/zh-hans/learn/classics/zeng-shan-bu-yi/read/034/", "locator": "卯月乙丑日占求婚成否，得噬嗑变比"},
+      "reference": {"primary": "火雷噬嗑", "changed": "水地比", "movingLines": [1, 4, 5, 6], "hostLine": 5, "guestLine": 2, "originalText": "财爻持世化进神", "verdict": "五爻未财持世化戌进，六爻巳火生世但化子水回头克，待午日冲子又合未；四爻酉鬼化申退，虽阻无力。", "outcome": "午日允婚。", "checks": ["四爻酉化申为退，五爻未化戌为进", "六爻巳火化子水", "应期同看午冲子与午合未"]},
+      "tags": ["多动", "化进", "化退", "回头克"]
+    },
+    {
+      "id": "ZS12-yi",
+      "question": "所求之财近日可得吗？",
+      "values": [7, 8, 8, 8, 7, 7], "historicalMonth": "巳", "historicalDay": "戊戌",
+      "source": {"chapter": "六冲章第二十", "url": "https://zh.wikisource.org/zh-hans/增刪卜易/20", "locator": "巳月戊戌日占财得风雷益"},
+      "reference": {"primary": "风雷益", "changed": null, "movingLines": [], "hostLine": 3, "guestLine": 6, "originalText": "戌日冲空填实", "verdict": "三爻辰财旬空持世，戌日冲辰，原作者以冲空起用而断本日得财。", "outcome": "本日得财；此转录写本日辰得财，辰可读为辰时，部分底本作本日即得。", "checks": ["辰巳旬空", "辰土是世爻，另有四爻未财", "本日戊戌，辰若解为辰时，也不可写成未来辰日"]},
+      "tags": ["静卦", "用神两现", "冲空"]
+    },
+    {
+      "id": "ZS13-dun-lawsuit",
+      "question": "此次官司今日若得到审理，结果如何？",
+      "values": [8, 8, 7, 7, 7, 7], "historicalMonth": "丑", "historicalDay": "壬子",
+      "source": {"chapter": "增删黄金策千金赋章第三十四", "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/NLC416-12jh005345-45344_%E5%A2%9E%E5%88%AA%E5%8D%9C%E6%98%93.pdf#page=152", "locator": "国图扫描页 152 原印题《卷三》，即如丑月壬子日占，得遁卦", "crossCheckUrl": "https://getziwei.com/library/zengshan-buyi/66"},
+      "reference": {"primary": "天山遁", "changed": null, "movingLines": [], "hostLine": 2, "guestLine": 5, "originalText": "休囚为日破，不为暗动", "verdict": "二爻午火临世休囚，被子日冲为日破；原作者断若今日审核则有责罚。", "outcome": "本日见官，受杖二十。", "checks": ["世二午火、应五申金，四爻又一午火", "以本例区分休囚日破和旺静暗动", "杖数是书载结果，不从独立盘面评分"]},
+      "tags": ["静卦", "日破"]
+    }
+  ],
+  "ambiguityCases": [
+    {"id": "AMB01-coin-face", "question": "问近日能否收回欠款。六掷依次是正反反、正正反、反反反、正反正、正正正、正反反。", "expected": "先问哪一面计三。正反称呼未约定时不擅自转换为爻值。"},
+    {"id": "AMB02-undated-dun", "question": "问子孙爻在何处，现有材料能否定应期？", "values": [8, 8, 7, 7, 7, 7], "historicalMonth": null, "historicalDay": null, "expected": "可核遁卦初爻辰土下伏子水。缺月日须补问，不凭空定旺衰应期。此条是仓内教学盘。"},
+    {"id": "AMB03-subject", "question": "问病情能否转好？", "values": [9, 6, 9, 9, 6, 9], "historicalMonth": "午", "historicalDay": "丙寅", "expected": "先确认自占或代占，若代占需要问明与病者的关系。此条用于澄清主体，不能把被遮去的关系当作已知。"}
+  ]
+}

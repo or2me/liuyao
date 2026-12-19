@@ -1,0 +1,7 @@
+name: liuyao_chart
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: ^3.13.4
+dependencies:
+  lunar: 1.7.9
